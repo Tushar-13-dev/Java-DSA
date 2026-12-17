@@ -1,3 +1,19 @@
+# Ignore everything by default
+/*
+
+#Keep only these DSA folders and .gitignore
+!.gitignore
+!/Arrays2/
+!/BinarySearch Questions/
+!/Bitwise Opreator/
+!/Sorting/
+!/RecurrsionArrays/
+!/Assigment Questions/
+!/Revision/
+!/RecursionRevision/
+!/Subset Recursion Questions/
+!/Recursion Maze/
+
 .idea/
 out/
 *.iml
