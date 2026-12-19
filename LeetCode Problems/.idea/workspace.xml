@@ -33,6 +33,7 @@
     "Application.PeakInArray.executor": "Run",
     "Application.Permutation.executor": "Run",
     "Application.RotatedSortedArray.executor": "Run",
+    "Application.TwoSumll.executor": "Run",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "main",
