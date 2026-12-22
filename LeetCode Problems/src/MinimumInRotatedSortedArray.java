@@ -2,7 +2,10 @@ public class MinimumInRotatedSortedArray {
 
     public static void main(String[] args) {
 
-        int[] nums = {};
+        int[] nums = {3,4,5,0,1,2};
+
+        int ans = minimum(nums ,0, nums.length-1);
+        System.out.println(ans);
     }
 
     static int minimum(int[]nums, int start, int end){
