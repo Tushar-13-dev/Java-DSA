@@ -16,7 +16,7 @@ public class TwoSumll {
 
         while(start<end){
 
-            
+
 
             int sum = arr[start]+arr[end];
 
