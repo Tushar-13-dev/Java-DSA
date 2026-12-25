@@ -34,6 +34,7 @@
   "keyToString": {
     "Application.DuplicateElementsInArray.executor": "Run",
     "Application.FindAllDuplicateElementInArray.executor": "Run",
+    "Application.FirstAndLastElementInArray.executor": "Run",
     "Application.MinimumInRotatedSortedArray.executor": "Run",
     "Application.PeakInArray.executor": "Run",
     "Application.Permutation.executor": "Run",
